@@ -40,8 +40,8 @@ Raw snapshot data lives in [`downloads.json`](downloads.json).
 | Repository | `N6REJ/mod_bears_pricing_tables` |
 | Update mode | daily |
 | Window | 180 days |
-| Snapshots collected | 59 |
-| Day / week / month | partial — week not enough history yet |
+| Snapshots collected | 60 |
+| Day / week / month | complete |
 
 `day`, `week`, and `month` stay flagged partial until the action has collected enough daily history to compare against. Expect roughly a week before weekly comparisons become meaningful and a month before monthly ones do.
 
