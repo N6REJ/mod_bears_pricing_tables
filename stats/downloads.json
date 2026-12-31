@@ -3,23 +3,23 @@
   "owner": "N6REJ",
   "repo": "mod_bears_pricing_tables",
   "visibility": "public",
-  "generatedAt": "2026-12-30T13:51:17.996Z",
+  "generatedAt": "2026-12-31T14:03:17.213Z",
   "stats": {
     "total": 566,
     "day": 0,
     "week": 6,
-    "month": 143
+    "month": 142
   },
   "partial": {
     "day": false,
     "week": false,
-    "month": false
+    "month": true
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 80,
+    "count": 81,
     "firstDate": "2026-10-10",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "series": {
       "2026-10-10": 189,
       "2026-10-11": 191,
@@ -100,7 +100,8 @@
       "2026-12-27": 565,
       "2026-12-28": 566,
       "2026-12-29": 566,
-      "2026-12-30": 566
+      "2026-12-30": 566,
+      "2026-12-31": 566
     }
   },
   "profile": {
